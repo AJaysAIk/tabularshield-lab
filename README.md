@@ -19,7 +19,6 @@ Public datasets only. No client data. No Cantabular, Queen's University or stati
 - [Research report](reports/RESEARCH_REPORT.md) — results, negative controls and decisions.
 - [Interactive report](reports/report.html) — download and open locally; standalone, no external scripts.
 - [Methods and threat model](docs/methodology.md) — what is measured and what is not.
-- [Learning and decision guide](docs/learning-guide.md) — reproduce, modify, explain.
 - [Reconstruction evidence](reports/reconstruction.json) — attacker-visible linear constraints.
 - [Data manifest](data/manifest.json) — citations, licences, transformations, SHA-256 hashes.
 
